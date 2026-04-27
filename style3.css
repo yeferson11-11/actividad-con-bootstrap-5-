@@ -1,0 +1,18 @@
+body {
+  
+    background-color: #f8f9fa;
+}
+
+.box1{
+    border: 2px solid green;
+    padding: 10px;
+}
+
+.box2{
+    border: 2px solid rgb(255, 4, 4);
+    padding: 10px;
+}
+
+.table-dark th {
+    background-color: #000000 !important;
+}
